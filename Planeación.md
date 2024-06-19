@@ -1,1 +1,5 @@
-Welcome to the argo_documentacion wiki!
+# Base de Datos
+
+ARGO V2 contará con diferentes DB asociadas a uno o varios microservicios. 
+
+La DB principal bajo un esquema de Base de Datos de Documentos, en MongoDB. 
