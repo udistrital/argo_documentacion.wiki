@@ -9,6 +9,6 @@ La DB principal bajo un esquema de Base de Datos de Documentos, en MongoDB.
 ```mermaid
 graph TD;
     subgraph Gestion_Contratos
-        A[NextJS Backend] --> B[MongoDB Database]
+        A[NextJS MS - 'gestion_contratos_crud'] --> B[MongoDB - 'gestion_contratos']
     end
 ```
