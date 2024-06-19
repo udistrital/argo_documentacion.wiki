@@ -28,6 +28,19 @@ La DB principal bajo un esquema de Base de Datos de Documentos, en MongoDB.
 
 ![Image](https://github.com/udistrital/argo_documentacion/assets/163943201/70346737-d9d6-4724-b20d-bd02c6f9338f)
 
+## Acta Inicio MS
+
+![Image](https://github.com/udistrital/argo_documentacion/assets/163943201/741722b3-a415-4393-bfeb-7fa9038eb4eb)
+
+## Contratista MS
+
+![Image](https://github.com/udistrital/argo_documentacion/assets/163943201/9f0727f3-c2a5-4bb6-8b92-45f45e1fb103)
+
+## Ordenador MS
+
+![Image](https://github.com/udistrital/argo_documentacion/assets/163943201/492f93c5-a9a3-4e13-9179-c0c0d7d8536e)
+
+
 
 # MicroServicios
 
